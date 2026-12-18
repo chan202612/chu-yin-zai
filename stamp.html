@@ -57,8 +57,12 @@
       </header>
 
       <section class="goal-block" id="goal-block" aria-label="目標">
-        <p class="goal-label">目標</p>
-        <h2 class="goal-title" id="goal-title"></h2>
+        <div class="goal-head">
+          <div class="goal-head__seal" id="seal-preview" aria-hidden="true"></div>
+          <div class="goal-head__text">
+            <h2 class="goal-title" id="goal-title"></h2>
+          </div>
+        </div>
         <textarea
           id="goal-input"
           class="goal-input"
@@ -67,13 +71,6 @@
           placeholder="寫低呢個目標…"
           hidden
         ></textarea>
-
-        <div class="seal-summary">
-          <div class="seal-summary__preview" id="seal-preview" aria-hidden="true"></div>
-          <div class="seal-summary__text">
-            <p class="seal-summary__name" id="seal-name"></p>
-          </div>
-        </div>
 
         <div class="seal-edit" id="seal-edit" hidden>
           <p class="seal-pick-label">揀印</p>

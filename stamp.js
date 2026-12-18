@@ -39,7 +39,6 @@
     menuDelete: document.getElementById("menu-delete"),
     sealPick: document.getElementById("stamp-seal-pick"),
     sealPreview: document.getElementById("seal-preview"),
-    sealName: document.getElementById("seal-name"),
     sealEdit: document.getElementById("seal-edit"),
     editActions: document.getElementById("edit-actions"),
     editCancel: document.getElementById("edit-cancel"),
@@ -167,7 +166,6 @@
 
     document.querySelector(".app--stamp")?.classList.toggle("is-editing", open);
     els.goalBlock.classList.toggle("is-editing", open);
-    els.goalTitle.hidden = open;
     els.goal.hidden = !open;
     els.sealEdit.hidden = !open;
     els.editActions.hidden = !open;
@@ -260,7 +258,6 @@
   function renderSealSummary() {
     const seal = getSeal(activeSealId());
     els.sealPreview.innerHTML = sealMarkup(seal.id);
-    els.sealName.textContent = seal.name;
   }
 
   function renderSealPick() {

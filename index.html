@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#18ac61" />
+    <title>儲印仔</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="blobs" aria-hidden="true">
+      <span class="blob blob--yellow"></span>
+      <span class="blob blob--green"></span>
+      <span class="blob blob--soft"></span>
+    </div>
+
+    <main class="app app--home">
+      <header class="masthead">
+        <div class="logo-mark" aria-hidden="true">
+          <span>叻</span>
+        </div>
+        <div class="masthead__text">
+          <h1 class="brand">儲印仔</h1>
+          <p class="tagline">一日一印</p>
+        </div>
+      </header>
+
+      <section class="home-intro">
+        <h2 class="section-title">我的目標</h2>
+        <p class="section-desc">撳入去蓋今日嘅印</p>
+      </section>
+
+      <section class="goal-list" id="goal-list" aria-label="目標列表"></section>
+    </main>
+
+    <a class="fab" href="add.html" aria-label="新增目標">
+      <span class="fab__plus" aria-hidden="true">+</span>
+    </a>
+
+    <script src="storage.js"></script>
+    <script src="seals.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>

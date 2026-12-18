@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#18ac61" />
+    <title>新增目標 · 儲印仔</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="blobs" aria-hidden="true">
+      <span class="blob blob--yellow"></span>
+      <span class="blob blob--green"></span>
+      <span class="blob blob--soft"></span>
+    </div>
+
+    <main class="app app--add">
+      <header class="stamp-top">
+        <a class="back-link" href="index.html">← 返回</a>
+      </header>
+
+      <section class="add-hero">
+        <h1 class="section-title">新增目標</h1>
+        <p class="section-desc">先揀印，再寫你想每日做到嘅事</p>
+      </section>
+
+      <section class="add-form" aria-label="新增目標">
+        <p class="seal-pick-label">揀個印</p>
+        <div class="seal-pick" id="add-seal-pick" role="radiogroup" aria-label="印樣"></div>
+
+        <label class="goal-label" for="new-goal">目標</label>
+        <input
+          id="new-goal"
+          class="add-goal__input add-goal__input--solo"
+          type="text"
+          maxlength="40"
+          placeholder="例如：每日沖涼"
+          autocomplete="off"
+        />
+
+        <button type="button" class="add-submit" id="add-goal-btn">開始儲印</button>
+      </section>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="seals.js"></script>
+    <script src="add.js"></script>
+  </body>
+</html>

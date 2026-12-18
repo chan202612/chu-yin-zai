@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#18ac61" />
+    <title>蓋印 · 儲印仔</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="blobs" aria-hidden="true">
+      <span class="blob blob--yellow"></span>
+      <span class="blob blob--green"></span>
+      <span class="blob blob--soft"></span>
+    </div>
+
+    <main class="app app--stamp">
+      <header class="stamp-top">
+        <a class="back-link" href="index.html">← 目標</a>
+
+        <div class="more-menu" id="more-menu">
+          <button
+            type="button"
+            class="more-btn"
+            id="more-btn"
+            aria-label="更多"
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            <span aria-hidden="true">⋯</span>
+          </button>
+          <div class="more-panel" id="more-panel" role="menu" hidden>
+            <button type="button" class="more-panel__item" id="menu-edit" role="menuitem">
+              修改
+            </button>
+            <button
+              type="button"
+              class="more-panel__item more-panel__item--danger"
+              id="menu-delete"
+              role="menuitem"
+            >
+              刪除
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section class="goal-block" id="goal-block" aria-label="目標">
+        <p class="goal-label">目標</p>
+        <h2 class="goal-title" id="goal-title"></h2>
+        <textarea
+          id="goal-input"
+          class="goal-input"
+          rows="2"
+          maxlength="80"
+          placeholder="寫低呢個目標…"
+          hidden
+        ></textarea>
+
+        <div class="seal-summary">
+          <div class="seal-summary__preview" id="seal-preview" aria-hidden="true"></div>
+          <div class="seal-summary__text">
+            <p class="seal-summary__name" id="seal-name"></p>
+          </div>
+        </div>
+
+        <div class="seal-edit" id="seal-edit" hidden>
+          <p class="seal-pick-label">揀印</p>
+          <div class="seal-pick" id="stamp-seal-pick" role="radiogroup" aria-label="印樣"></div>
+        </div>
+
+        <div class="edit-actions" id="edit-actions" hidden>
+          <button type="button" class="edit-cancel" id="edit-cancel">取消</button>
+          <button type="button" class="edit-save" id="edit-save">完成</button>
+        </div>
+      </section>
+
+      <section class="sheet" aria-label="月曆">
+        <div class="month-bar">
+          <button type="button" class="nav-btn" id="prev-month" aria-label="上個月">
+            ←
+          </button>
+          <div class="month-heading">
+            <p class="month-year" id="month-year"></p>
+            <h2 class="month-number" id="month-number"></h2>
+          </div>
+          <button type="button" class="nav-btn" id="next-month" aria-label="下個月">
+            →
+          </button>
+        </div>
+
+        <p class="month-stats" id="month-stats"></p>
+
+        <div class="weekday-row" aria-hidden="true">
+          <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span
+          ><span>五</span><span>六</span>
+        </div>
+
+        <div class="calendar-grid" id="calendar" role="grid"></div>
+      </section>
+
+      <section class="actions">
+        <button type="button" class="stamp-today" id="stamp-today">
+          <span class="stamp-today__seal" id="stamp-today-seal" aria-hidden="true"></span>
+          <span class="stamp-today__label">今日蓋印</span>
+        </button>
+        <p class="tip">撳日子補蓋 · 再撳取消 · 撳錯可復原</p>
+      </section>
+    </main>
+
+    <div class="ink-splash" id="ink-splash" aria-hidden="true"></div>
+
+    <div class="undo-toast" id="undo-toast" hidden>
+      <p class="undo-toast__msg" id="undo-toast-msg"></p>
+      <button type="button" class="undo-toast__btn" id="undo-toast-btn">復原</button>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="seals.js"></script>
+    <script src="stamp.js"></script>
+  </body>
+</html>

@@ -40,7 +40,7 @@
   // 方方：綠
   function squareSvg(uid) {
     return `
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         ${roughFilter(uid)}
         <g filter="url(#rough-${uid})">
           <path fill="#18ac61" d="
@@ -57,7 +57,7 @@
   // 圓圓：黃
   function circleSvg(uid) {
     return `
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         ${roughFilter(uid)}
         <g filter="url(#rough-${uid})">
           <path fill="#ffda1c" d="
@@ -73,7 +73,7 @@
   // 尖尖：珊瑚橙三角形
   function triangleSvg(uid) {
     return `
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         ${roughFilter(uid)}
         <g filter="url(#rough-${uid})">
           <path fill="#ff7a45" d="
@@ -93,7 +93,7 @@
   // 閃閃：天空藍・肥潤五角星
   function starSvg(uid) {
     return `
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         ${roughFilter(uid)}
         <g filter="url(#rough-${uid})">
           <path fill="#4db7ff" d="
@@ -119,7 +119,7 @@
   // 心心：粉紅・圓潤肥心
   function heartSvg(uid) {
     return `
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         ${roughFilter(uid)}
         <g filter="url(#rough-${uid})">
           <path fill="#ff5e8a" d="
